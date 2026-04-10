@@ -1,0 +1,29 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="900" fill="#02040F"/>
+  <ellipse cx="1160" cy="162" rx="250" ry="170" fill="#0284C7" fill-opacity="0.15"/>
+  <ellipse cx="252" cy="724" rx="216" ry="168" fill="#4F46E5" fill-opacity="0.12"/>
+  <rect x="122" y="136" width="1156" height="628" rx="38" fill="#06101F" stroke="#0EA5E9" stroke-opacity="0.5"/>
+  <rect x="190" y="232" width="222" height="132" rx="24" fill="#091227" stroke="#164E63"/>
+  <rect x="588" y="232" width="222" height="132" rx="24" fill="#091227" stroke="#2563EB"/>
+  <rect x="986" y="232" width="222" height="132" rx="24" fill="#091227" stroke="#7C3AED"/>
+  <rect x="190" y="530" width="222" height="132" rx="24" fill="#091227" stroke="#22D3EE"/>
+  <rect x="588" y="530" width="222" height="132" rx="24" fill="#091227" stroke="#38BDF8"/>
+  <rect x="986" y="530" width="222" height="132" rx="24" fill="#091227" stroke="#818CF8"/>
+  <path d="M412 298H588" stroke="#67E8F9" stroke-width="6" stroke-dasharray="14 12"/>
+  <path d="M810 298H986" stroke="#67E8F9" stroke-width="6" stroke-dasharray="14 12"/>
+  <path d="M301 364V530" stroke="#67E8F9" stroke-width="6" stroke-dasharray="14 12"/>
+  <path d="M699 364V530" stroke="#67E8F9" stroke-width="6" stroke-dasharray="14 12"/>
+  <path d="M1097 364V530" stroke="#67E8F9" stroke-width="6" stroke-dasharray="14 12"/>
+  <circle cx="301" cy="298" r="26" fill="#0EA5E9" fill-opacity="0.28"/>
+  <circle cx="699" cy="298" r="26" fill="#2563EB" fill-opacity="0.28"/>
+  <circle cx="1097" cy="298" r="26" fill="#7C3AED" fill-opacity="0.28"/>
+  <circle cx="301" cy="596" r="26" fill="#22D3EE" fill-opacity="0.28"/>
+  <circle cx="699" cy="596" r="26" fill="#38BDF8" fill-opacity="0.28"/>
+  <circle cx="1097" cy="596" r="26" fill="#818CF8" fill-opacity="0.28"/>
+  <rect x="232" y="258" width="138" height="20" rx="10" fill="#0B132A"/>
+  <rect x="630" y="258" width="138" height="20" rx="10" fill="#0B132A"/>
+  <rect x="1028" y="258" width="138" height="20" rx="10" fill="#0B132A"/>
+  <rect x="232" y="556" width="138" height="20" rx="10" fill="#0B132A"/>
+  <rect x="630" y="556" width="138" height="20" rx="10" fill="#0B132A"/>
+  <rect x="1028" y="556" width="138" height="20" rx="10" fill="#0B132A"/>
+</svg>

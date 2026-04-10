@@ -1,0 +1,239 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #01030c;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.28);
+  color: white;
+}
+
+.glass-panel {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, rgba(6, 10, 20, 0.82), rgba(4, 6, 14, 0.9));
+  box-shadow: 0 14px 60px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border-radius: 2rem;
+}
+
+.input-field {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 0.95rem 1rem;
+  color: white;
+  outline: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.input-field::placeholder {
+  color: rgba(255, 255, 255, 0.34);
+}
+
+.input-field:focus {
+  border-color: rgba(103, 232, 249, 0.4);
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.08);
+}
+
+.timeline-dot {
+  height: 14px;
+  width: 14px;
+  border-radius: 999px;
+  border: 2px solid rgba(34, 211, 238, 0.9);
+  background: rgba(2, 6, 23, 1);
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.5);
+}
+
+.star {
+  position: absolute;
+  border-radius: 999px;
+  background: white;
+  animation: twinkle ease-in-out infinite;
+}
+
+.galaxy {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(2px);
+  will-change: transform;
+}
+
+.galaxy::before,
+.galaxy::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.galaxy-main {
+  right: -16rem;
+  top: -10rem;
+  height: 38rem;
+  width: 38rem;
+  background:
+    radial-gradient(circle at center, rgba(103, 232, 249, 0.22), rgba(59, 130, 246, 0.14) 18%, rgba(76, 29, 149, 0.12) 30%, transparent 55%),
+    conic-gradient(from 40deg, rgba(34, 211, 238, 0.16), transparent 18%, rgba(96, 165, 250, 0.22), transparent 40%, rgba(129, 140, 248, 0.16), transparent 60%, rgba(34, 211, 238, 0.12), transparent 80%);
+  animation: spinGalaxy 34s linear infinite;
+  opacity: 0.82;
+}
+
+.galaxy-main::before {
+  background:
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.88), rgba(125, 211, 252, 0.4) 9%, rgba(34, 211, 238, 0.14) 18%, transparent 28%),
+    conic-gradient(from 10deg, rgba(59, 130, 246, 0.12), transparent 30%, rgba(34, 211, 238, 0.14), transparent 64%, rgba(56, 189, 248, 0.12), transparent 100%);
+  filter: blur(8px);
+  animation: spinGalaxyReverse 24s linear infinite;
+}
+
+.galaxy-main::after {
+  inset: 18%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.68), rgba(125, 211, 252, 0.2) 22%, transparent 56%);
+  filter: blur(7px);
+  animation: pulse 6s ease-in-out infinite;
+}
+
+.galaxy-secondary {
+  left: -12rem;
+  bottom: -12rem;
+  height: 24rem;
+  width: 24rem;
+  background:
+    radial-gradient(circle at center, rgba(59, 130, 246, 0.14), rgba(76, 29, 149, 0.1) 22%, transparent 58%),
+    conic-gradient(from 180deg, rgba(34, 211, 238, 0.08), transparent 26%, rgba(96, 165, 250, 0.12), transparent 50%, rgba(109, 40, 217, 0.12), transparent 76%);
+  animation: spinGalaxy 42s linear infinite;
+}
+
+.nebula {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(50px);
+  opacity: 0.28;
+}
+
+.nebula-one {
+  right: 18%;
+  top: 18%;
+  height: 16rem;
+  width: 16rem;
+  background: rgba(34, 211, 238, 0.18);
+  animation: drift 16s ease-in-out infinite;
+}
+
+.nebula-two {
+  left: 10%;
+  top: 34%;
+  height: 10rem;
+  width: 10rem;
+  background: rgba(76, 29, 149, 0.18);
+  animation: drift 20s ease-in-out infinite reverse;
+}
+
+.galaxy-orbit {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+}
+
+.orbiter {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 999px;
+  animation-name: orbit;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.shooting {
+  position: absolute;
+  width: 180px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(103, 232, 249, 0.75), rgba(255, 255, 255, 0));
+  opacity: 0.5;
+  filter: blur(1px);
+}
+
+.shooting-one {
+  right: 16%;
+  top: 14%;
+  animation: shooting 14s linear infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { transform: scale(0.85); opacity: 0.2; }
+  40% { transform: scale(1.14); opacity: 1; }
+  70% { transform: scale(0.95); opacity: 0.4; }
+}
+
+@keyframes spinGalaxy {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinGalaxyReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(0.96); opacity: 0.76; }
+  50% { transform: scale(1.05); opacity: 1; }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(14px, -18px, 0); }
+}
+
+@keyframes orbit {
+  from { transform: rotate(0deg) translateX(var(--orbit-radius)) rotate(0deg); }
+  to { transform: rotate(360deg) translateX(var(--orbit-radius)) rotate(-360deg); }
+}
+
+@keyframes shooting {
+  0% { transform: translate3d(-30px, 0, 0) rotate(-24deg); opacity: 0; }
+  12% { opacity: 0.65; }
+  100% { transform: translate3d(360px, 140px, 0) rotate(-24deg); opacity: 0; }
+}
+
+@media (max-width: 900px) {
+  .galaxy-main {
+    right: -18rem;
+    top: -12rem;
+    height: 30rem;
+    width: 30rem;
+  }
+
+  .galaxy-secondary {
+    left: -10rem;
+    bottom: -10rem;
+  }
+}
