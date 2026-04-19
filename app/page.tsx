@@ -153,25 +153,31 @@ export default function Home() {
         <section id="about" className="space-y-10 py-16">
           <SectionHeading
             eyebrow="About"
-            title="Darker, faster, and more alive."
-            text="The background motion is lighter on the browser now, the first card became a live project showcase, and every project uses custom visuals generated for this portfolio build."
+            title="Building AI-powered systems that scale in production."
+            text="I design and deliver production-grade AI systems combining LLMs, real-time pipelines, and scalable backend infrastructure into reliable, high-performance platforms."
           />
 
           <div className="grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
             <GlassCard className="p-7 md:p-8">
               <div className="space-y-6 text-lg leading-9 text-white/72">
                 <p>
-                  I build production systems that connect retrieval, inference,
-                  APIs, and user experience into one coherent product surface.
+                  I design and ship production-grade systems that combine AI,
+                  backend infrastructure, and user-facing applications into
+                  scalable, reliable platforms.
                 </p>
                 <p>
-                  My work spans AI-powered support automation, recommendation
-                  systems, microservices, real-time pipelines, and modern
-                  TypeScript applications built for speed and resilience.
+                  My focus is on LLM-powered architectures including RAG
+                  pipelines, real-time data systems, and distributed
+                  microservices built for low latency and high reliability.
                 </p>
                 <p>
-                  I enjoy turning complex architecture into interfaces that feel
-                  fast, confident, and real.
+                  I’ve delivered AI platforms that automate workflows, improve
+                  performance, and turn complex data into intelligent, usable
+                  products.
+                </p>
+                <p>
+                  I care about building systems that are not just functional,
+                  but fast, resilient, and intuitive to use.
                 </p>
               </div>
             </GlassCard>
@@ -272,7 +278,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Timeline"
             title="Professional timeline"
-            text="An alternating timeline inspired by your reference, rebuilt with darker tones, lighter effects, and cleaner interaction performance."
+            text="A progression of building and scaling production systems from full-stack applications to AI-driven platforms, real-time data pipelines, and distributed architectures."
           />
 
           <div className="relative mx-auto mt-6 grid gap-8 lg:gap-10">

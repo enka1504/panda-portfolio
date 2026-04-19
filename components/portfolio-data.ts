@@ -44,7 +44,7 @@ export const expertiseCards = [
   },
   {
     title: "Backend Systems",
-    text: "Node.js, NestJS, Express, ASP.NET Core, GraphQL, WebSockets, and distributed APIs.",
+    text: "Node.js, NestJS, Python, Express, ASP.NET Core, GraphQL, WebSockets, and distributed APIs.",
   },
   {
     title: "Frontend Delivery",
