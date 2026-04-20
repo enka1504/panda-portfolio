@@ -20,8 +20,8 @@ export default function Home() {
     <main className="relative min-h-screen overflow-hidden bg-transparent text-white">
       <GalaxyBackground />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-6 pb-24 pt-6 md:px-10 lg:px-12">
-        <header className="sticky top-0 z-40 mb-10 rounded-full border border-white/8 bg-black/45 px-5 py-4 backdrop-blur-md">
+      <div className="relative z-10 mx-auto max-w-7xl px-6 pb-24 pt-20 md:px-10 lg:px-12">
+        <header className="fixed top-0 left-0 right-0 z-40 mb-10 rounded-full border border-white/8 bg-black/45 px-5 py-4 backdrop-blur-md mx-auto max-w-7xl md:px-10 lg:px-12">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <Link href="#top" className="flex items-center gap-3 text-white">
               <span className="flex h-11 w-11 items-center justify-center rounded-full border border-cyan-300/60 bg-cyan-400/8 text-sm font-semibold text-cyan-200 shadow-[0_0_28px_rgba(34,211,238,0.18)]">
