@@ -2,6 +2,7 @@ import Link from "next/link";
 import { GalaxyBackground } from "@/components/GalaxyBackground";
 import { HeroProjectCarousel } from "@/components/HeroProjectCarousel";
 import { ContactForm } from "@/components/ContactForm";
+import { HashLink } from "@/components/HashLink";
 import { Mail, Phone, Pin, Spark } from "@/components/icons";
 import {
   education,
@@ -23,31 +24,34 @@ export default function Home() {
       <div className="relative z-10 mx-auto max-w-7xl px-6 pb-24 pt-20 md:px-10 lg:px-12">
         <header className="fixed top-0 left-0 right-0 z-40 mb-10 rounded-full border border-white/8 bg-black/45 px-5 py-4 backdrop-blur-md mx-auto max-w-7xl md:px-10 lg:px-12">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <Link href="#top" className="flex items-center gap-3 text-white">
+            <HashLink
+              href="#top"
+              className="flex items-center gap-3 text-white"
+            >
               <span className="flex h-11 w-11 items-center justify-center rounded-full border border-cyan-300/60 bg-cyan-400/8 text-sm font-semibold text-cyan-200 shadow-[0_0_28px_rgba(34,211,238,0.18)]">
                 {profile.initials}
               </span>
               <span className="text-sm font-semibold tracking-[0.28em] text-cyan-200/90">
                 RYAN
               </span>
-            </Link>
+            </HashLink>
 
             <nav className="hidden items-center gap-8 text-sm text-white/60 md:flex">
-              <Link href="#about" className="hover:text-cyan-200">
+              <HashLink href="#about" className="hover:text-cyan-200">
                 About
-              </Link>
-              <Link href="#projects" className="hover:text-cyan-200">
+              </HashLink>
+              <HashLink href="#projects" className="hover:text-cyan-200">
                 Projects
-              </Link>
-              <Link href="#timeline" className="hover:text-cyan-200">
+              </HashLink>
+              <HashLink href="#timeline" className="hover:text-cyan-200">
                 Timeline
-              </Link>
-              <Link href="#focus" className="hover:text-cyan-200">
+              </HashLink>
+              <HashLink href="#focus" className="hover:text-cyan-200">
                 Focus
-              </Link>
-              <Link href="#contact" className="hover:text-cyan-200">
+              </HashLink>
+              <HashLink href="#contact" className="hover:text-cyan-200">
                 Contact
-              </Link>
+              </HashLink>
             </nav>
           </div>
         </header>
