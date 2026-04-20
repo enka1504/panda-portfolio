@@ -133,7 +133,7 @@ export const projects: Project[] = [
     detail:
       "This case study reflects the AI-powered support automation work described in the resume: intent classification, retrieval-augmented generation, and performance tuning applied to a production backend environment.",
     referenceHref: "https://www.accenture.com/us-en/services/supply-chain",
-    referenceLabel: "LangChain / RAG reference",
+    referenceLabel: "Live Demo",
     heroBlurb:
       "Support workflows, retrieval, and orchestration brought together in one production surface.",
   },
@@ -167,7 +167,7 @@ export const projects: Project[] = [
     detail:
       "This work is based on the resume experience around AI-driven optimization systems and the event-driven architecture processing more than ten million daily events.",
     referenceHref: "https://stratusgrid.com/",
-    referenceLabel: "Redis / event pipeline reference",
+    referenceLabel: "Live Demo",
     heroBlurb:
       "Live telemetry, optimization feedback loops, and high-volume event processing.",
   },
@@ -201,7 +201,7 @@ export const projects: Project[] = [
     detail:
       "This project page reflects the SaaS platform, recommendation features, and modern frontend work summarized under the Bluecore role in the resume.",
     referenceHref: "https://alby.com/",
-    referenceLabel: "Next.js / real-time UX reference",
+    referenceLabel: "Live Demo",
     heroBlurb:
       "Recommendation quality, relevance, and frontend speed working as one system.",
   },
@@ -236,7 +236,7 @@ export const projects: Project[] = [
     detail:
       "This case study is grounded in the microservices architecture and backend tuning outcomes from the Accenture experience in the resume.",
     referenceHref: "https://www.accenture.com/us-en/services/cloud",
-    referenceLabel: "AWS microservices reference",
+    referenceLabel: "Live Demo",
     heroBlurb:
       "Decoupled service architecture enabling resilient, scalable, and fault-tolerant AI delivery in enterprise environments.",
   },
