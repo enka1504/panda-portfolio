@@ -28,6 +28,8 @@ export const profile = {
   phone: "+1 (334) 390-8925",
   primaryCta: "mailto:nglallsop25356@gmail.com",
   secondaryCta: "tel:+13343908925",
+  github: "https://github.com/saintOne",
+  linkedin: "https://linkedin.com/in/ryanjosephsmith",
 };
 
 export const heroMetrics = [

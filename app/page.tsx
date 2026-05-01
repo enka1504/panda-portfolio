@@ -3,7 +3,7 @@ import { GalaxyBackground } from "@/components/GalaxyBackground";
 import { HeroProjectCarousel } from "@/components/HeroProjectCarousel";
 import { ContactForm } from "@/components/ContactForm";
 import { HashLink } from "@/components/HashLink";
-import { Mail, Phone, Pin, Spark } from "@/components/icons";
+import { Mail, Phone, Pin, Spark, Github, Linkedin } from "@/components/icons";
 import {
   education,
   expertiseCards,
@@ -24,10 +24,7 @@ export default function Home() {
       <div className="relative z-10 mx-auto max-w-7xl px-6 pb-24 pt-20 md:px-10 lg:px-12">
         <header className="fixed top-0 left-0 right-0 z-40 mb-10 rounded-full border border-white/8 bg-black/45 px-5 py-4 backdrop-blur-md mx-auto max-w-7xl md:px-10 lg:px-12">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <HashLink
-              href="#top"
-              className="flex items-center gap-3 text-white"
-            >
+            <HashLink href="#" className="flex items-center gap-3 text-white">
               <span className="flex h-11 w-11 items-center justify-center rounded-full border border-cyan-300/60 bg-cyan-400/8 text-sm font-semibold text-cyan-200 shadow-[0_0_28px_rgba(34,211,238,0.18)]">
                 {profile.initials}
               </span>
@@ -44,10 +41,10 @@ export default function Home() {
                 Projects
               </HashLink>
               <HashLink href="#timeline" className="hover:text-cyan-200">
-                Timeline
+                Experience
               </HashLink>
               <HashLink href="#focus" className="hover:text-cyan-200">
-                Focus
+                Skills
               </HashLink>
               <HashLink href="#contact" className="hover:text-cyan-200">
                 Contact
@@ -86,7 +83,9 @@ export default function Home() {
             </div>
 
             <div className="flex flex-wrap gap-3">
-              <CTAButton href="#projects">View Projects</CTAButton>
+              <CTAButton href="https://drive.google.com/file/d/1N-RpL1paldYV-bBY0fZc2Q9QQKK-oVC0/view?usp=sharing">
+                View My Resume
+              </CTAButton>
               <CTAButton href="#contact" secondary>
                 Get in Touch
               </CTAButton>
@@ -126,29 +125,50 @@ export default function Home() {
 
               <HeroProjectCarousel projects={projects} />
 
-              <div className="grid gap-3 rounded-[1.75rem] border border-white/8 bg-white/4 p-4 text-sm text-white/70 sm:grid-cols-2 xl:grid-cols-3">
-                <div className="flex min-w-0 items-center gap-3 rounded-2xl border border-white/6 bg-black/15 px-4 py-3">
-                  <Pin className="h-4 w-4 shrink-0 text-cyan-300" />
-                  <span className="truncate">{profile.location}</span>
-                </div>
-                <div className="flex min-w-0 items-center gap-3 rounded-2xl border border-white/6 bg-black/15 px-4 py-3">
-                  <Mail className="h-4 w-4 shrink-0 text-cyan-300" />
-                  <a
-                    href={profile.primaryCta}
-                    className="min-w-0 truncate hover:text-cyan-100"
-                  >
-                    {profile.email}
-                  </a>
-                </div>
-                <div className="flex min-w-0 items-center gap-3 rounded-2xl border border-white/6 bg-black/15 px-4 py-3 xl:justify-start">
-                  <Phone className="h-4 w-4 shrink-0 text-cyan-300" />
-                  <a
-                    href={profile.secondaryCta}
-                    className="min-w-0 break-words hover:text-cyan-100"
-                  >
-                    {profile.phone}
-                  </a>
-                </div>
+              <div className="flex items-center justify-center gap-4 rounded-[1.75rem]">
+                {/* Location */}
+                <a
+                  href="https://www.google.com/maps?q=Philadelphia,+Pennsylvania,+USA"
+                  className="group flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-black/20"
+                >
+                  <Pin className="h-5 w-5 text-white/70 group-hover:text-white/90" />
+                </a>
+
+                {/* Email */}
+                <a
+                  href={`mailto:${profile.email}`}
+                  className="group flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-black/20"
+                >
+                  <Mail className="h-5 w-5 text-white/70 group-hover:text-white/90" />
+                </a>
+
+                {/* Phone */}
+                <a
+                  href={`tel:${profile.phone}`}
+                  className="group flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-black/20"
+                >
+                  <Phone className="h-5 w-5 text-white/70 group-hover:text-white/90" />
+                </a>
+
+                {/* GitHub */}
+                <a
+                  href={profile.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-black/20"
+                >
+                  <Github className="h-5 w-5 text-white/70 group-hover:text-white/90" />
+                </a>
+
+                {/* LinkedIn */}
+                <a
+                  href={profile.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-black/20"
+                >
+                  <Linkedin className="h-5 w-5 text-white/70 group-hover:text-white/90" />
+                </a>
               </div>
             </div>
           </GlassCard>
