@@ -83,7 +83,7 @@ export default function Home() {
             </div>
 
             <div className="flex flex-wrap gap-3">
-              <CTAButton href="https://drive.google.com/file/d/1N-RpL1paldYV-bBY0fZc2Q9QQKK-oVC0/view?usp=sharing">
+              <CTAButton href="https://drive.google.com/file/d/13GU2MxxLxtIw-L5R-5eUrolDXaJmjhJz/view?usp=sharing">
                 View My Resume
               </CTAButton>
               <CTAButton href="#contact" secondary>
